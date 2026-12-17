@@ -1,9 +1,13 @@
 {
-  "updated_at": "2026-12-16T19:15:28.814269+00:00",
+  "updated_at": "2026-12-17T01:41:04.827737+00:00",
   "data_referencia": "2026-12-16",
   "airport_icao": "SBGO",
   "airport_name": "Goiania",
-  "airport_info": {},
+  "airport_info": {
+    "sg_aerodromo_icao": "SBGO",
+    "sg_aerodromo_iata": "GYN",
+    "descricao": "SANTA GENOVEVA/GOIÂNIA - GOIÂNIA - GO - BRASIL"
+  },
   "source": "SIROS/ANAC",
   "source_url": "https://sas.anac.gov.br/sas/siros_api/",
   "arrivals": [
